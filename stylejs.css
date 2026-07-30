@@ -1,0 +1,69 @@
+
+.heading{
+    margin: 0px;
+    padding: 0px;
+    text-align: center;
+    height:70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    color: white;
+    background-color: #081b31;
+}
+.choice{
+    width: 200px;
+    height: 200px;
+     border-radius: 50%; 
+    border: 1px solid black;
+} 
+#rock{
+    background-image: url("rock.png");
+    background-size: cover;
+}
+#paper{
+    background-image: url('paper.png');
+    background-size: cover;
+}
+#scissors{
+    background-image: url('scissor.png');
+    background-size: cover;
+}
+.images{
+    display:flex;
+justify-content: center;
+gap:4rem;
+margin-top: 130px;
+}
+.scoreboard{
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+    margin-top: 40px;
+    font-size: 20px;
+}
+.choice:hover{
+    opacity: 0.5;
+    cursor: pointer;
+}
+#user-score, #computer-score{
+    font-weight: bold;
+    font-size: 40px;
+}
+.msgcontainer{
+    margin-top: 10px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+    
+}
+.msg{
+    border: 4px solid black;
+    border-radius: 5px;
+     color: white;
+    background-color: #081b31;
+    height: 45px;
+    padding: 5px;
+    align-items: center;
+}
